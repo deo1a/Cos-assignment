@@ -1,4 +1,8 @@
 # US Federal Income Tax Calculator (2009)
+#NAME: ADEOLA ASABI ADEOLA
+#PROGRAMME: CYBERSECURITY
+#MATRIC NO: BU24CYB1005
+#COURSE CODE: COS201
 
 def compute_tax(status, income):
     # Tax brackets for each filing status
